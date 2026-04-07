@@ -1,0 +1,29 @@
+# Large dataset files (SVHN)
+data/*.mat
+data/SVHN_32x32/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary files
+*.tmp
+*.log
+
+# OS
+.DS_Store
+.env
