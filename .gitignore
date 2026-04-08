@@ -1,6 +1,7 @@
 # Large dataset files (SVHN)
 data/*.mat
 data/SVHN_32x32/
+data/
 
 # Python cache
 __pycache__/
